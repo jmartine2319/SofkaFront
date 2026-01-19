@@ -1,0 +1,17 @@
+body {
+    font-family: Roboto, Arial, sans-serif;
+    margin: 20px;
+    padding: 0px;
+}
+button {
+  background: #7340a7;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover {
+  background: #5a2d80;
+}

@@ -1,0 +1,23 @@
+<div class="dialog-wrapper">  
+  <div class="dialog-header">
+    <h2>{{titulo}}</h2>
+  </div>
+
+  <div class="dialog-content">
+    <form class="gestion-form" [formGroup]="formGestion">
+    
+      <div class="field">
+        <label for="fecha">Fecha:</label>
+        <input id="fecha" type="date" formControlName="fecha" />
+
+        <label for="monto">Monto:</label>
+        <input id="monto" type="number" formControlName="monto" placeholder="Monto" />
+      </div>
+    </form>
+  </div>
+
+  <div class="dialog-actions">
+    <button type="button" (click)="cancel()">Cancelar</button>
+    <button type="button" (click)="submit()" [disabled]="formGestion.invalid">Guardar</button>
+  </div>
+</div>

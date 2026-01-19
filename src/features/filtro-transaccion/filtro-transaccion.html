@@ -1,0 +1,32 @@
+<div class="dialog-wrapper">
+  <div class="dialog-header">
+    <h2>Buscar Transacción</h2>
+  </div>
+
+  <div class="dialog-content">
+    <form class="gestion-form" [formGroup]="formFiltro">
+      <div class="field">
+        <label for="fechaInicio">Fecha Inicio:</label>
+        <input 
+          id="fechaInicio" 
+          type="date" 
+          formControlName="fechaInicio"
+          class="form-input" />
+      </div>
+
+      <div class="field">
+        <label for="fechaFin">Fecha Fin:</label>
+        <input 
+          id="fechaFin" 
+          type="date" 
+          formControlName="fechaFin"
+          class="form-input" />
+      </div>
+    </form>
+  </div>
+
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-secondary" (click)="cancel()">Cancelar</button>
+    <button type="button" class="btn btn-primary" (click)="submit()" [disabled]="formFiltro.invalid">Buscar</button>
+  </div>
+</div>

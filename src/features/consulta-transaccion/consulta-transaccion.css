@@ -1,0 +1,91 @@
+
+.transaccion-tabla-container {
+  margin-top: 1.25rem;
+}
+
+.menu {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 16px 0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.menu-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 0 16px;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: white;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.menu-btn:hover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.menu-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.2);
+}
+
+.menu-btn .icon {
+  font-size: 16px;
+}
+
+.menu-btn .label {
+  font-weight: 600;
+}
+
+.sinresultado-container{
+  text-align: center;
+  margin-top: 50px;
+  color: #555;
+  padding: 10px;
+  margin-bottom: 30px;
+}
+
+.inventario-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(12,35,64,0.06);
+  margin-bottom: 30px;
+}
+
+.inventario-tabla thead th {
+  background: linear-gradient(90deg,#c2c4c9,#dadada);
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  font-weight: 600;
+  color: #0b2a4a;
+  border-bottom: 1px solid rgba(9,46,102,0.06);
+}
+
+.inventario-tabla tbody td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid rgba(9,46,102,0.04);
+  color: #0b2a4a;
+}
+

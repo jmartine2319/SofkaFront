@@ -1,0 +1,44 @@
+<app-encabezado></app-encabezado>
+<div class="transaccion-tabla-container">
+    <nav class="menu">
+        <div class="menu-container">
+            <button class="menu-btn" (click)="abrirFiltro()">
+                <span class="icon">🔍</span>
+                <span class="label">Buscar</span>
+            </button>
+            <button class="menu-btn" (click)="abrirModal(-1)">
+                <span class="icon">➕</span>
+                <span class="label">Agregar</span>
+            </button>
+        </div>
+    </nav>
+
+    <h3>Lista de comisiones</h3>
+    <table class="inventario-tabla" *ngIf="transaccionLista.length > 0">
+    <thead>
+        <tr>
+        <th>Id</th>
+        <th>Monto</th>
+        <th>Fecha</th>
+        <th>Porcentaje</th>
+        <th class="num">Acción</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let it of transaccionLista; let i = index">
+        <td>{{ it.id }}</td>
+        <td>{{ it.monto }}</td>
+        <td>{{ it.fecha }}</td>
+        <td>{{ it.porcentaje }}</td>
+        <td class="actions-cell">
+            <button type="button" (click)="abrirModal(i)">Editar</button>
+        </td>
+        </tr>
+    </tbody>
+    </table>
+    <div class="sinresultado-container" *ngIf="transaccionLista.length === 0">
+        No hay transacciones actualmente.  
+    </div>
+
+</div>
+<app-piepagina></app-piepagina>
